@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>ขนมมงคล 9 ชนิด | สถานที่และงานที่นิยมใช้</title>
+
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:url("https://i.imgur.com/5ZQZQZP.jpg");
+    background-size:cover;
+    background-attachment:fixed;
+    color:#3b2a1a;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    position:fixed;top:0;width:100%;
+    background:rgba(120,0,0,0.95);
+    padding:15px 40px;
+    display:flex;justify-content:space-between;
+    align-items:center;z-index:1000;
+}
+nav h3{color:gold;margin:0;}
+nav a{
+    color:white;text-decoration:none;
+    margin-left:20px;font-weight:bold;
+}
+nav a:hover{color:gold;}
+
+section{padding:120px 80px;}
+
+/* ===== กรอบหลัก ===== */
+.thai-box{
+    background:rgba(255,255,255,0.97);
+    padding:60px;border-radius:30px;
+    border:25px solid transparent;
+    border-image:url("https://i.imgur.com/2sF4FfO.png") 30 round;
+    box-shadow:0 25px 50px rgba(0,0,0,0.3);
+}
+
+/* ===== หัวข้อ ===== */
+h1{text-align:center;color:#b8860b;font-size:44px;}
+h2{color:#b8860b;margin-bottom:10px;}
+
+/* ===== GRID งานพิธี ===== */
+.occasion-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:40px;
+    margin-top:50px;
+}
+
+/* ===== CARD ===== */
+.card{
+    background:linear-gradient(#fff,#fff6dc);
+    border:3px solid #d4af37;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-12px);
+}
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    cursor:pointer;
+}
+.card .content{
+    padding:25px;
+}
+.card h3{
+    color:#8b6b1f;
+    margin-top:0;
+}
+
+/* ===== LIGHTBOX ===== */
+.lightbox{
+    position:fixed;top:0;left:0;
+    width:100%;height:100%;
+    background:rgba(0,0,0,0.85);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:2000;
+}
+.lightbox img{
+    max-width:80%;
+    max-height:80%;
+    border-radius:20px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#3a1f0a;color:gold;
+    text-align:center;padding:40px;
+}
+footer a{
+    color:gold;text-decoration:none;
+    margin:0 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+    section{padding:120px 30px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+<h3>ขนมมงคล 9 ชนิด</h3>
+<div>
+<a href="index.html">หน้าแรก</a>
+<a href="history.html">ประวัติ</a>
+<a href="howto.html">ขั้นตอน</a>
+<a href="occasion.html">โอกาส</a>
+<a href="place.html">แหล่งดัง</a>
+</div>
+</nav>
+
+<section>
+<div class="thai-box">
+
+<h1>สถานที่และงานที่นิยมใช้ขนมมงคล 9 ชนิด</h1>
+
+<p style="font-size:18px;line-height:1.9;text-align:center;">
+ขนมมงคลไทยนิยมใช้ในงานพิธีสำคัญต่าง ๆ
+เพื่อเสริมความเป็นสิริมงคล ความเจริญรุ่งเรือง
+และความสุขในชีวิต
+</p>
+
+<div class="occasion-grid">
+
+<!-- งานแต่งงาน -->
+<div class="card">
+<img src="งานเเต่ง.jpeg" onclick="openLightbox(this.src)">
+<div class="content">
+<h3>งานแต่งงาน</h3>
+<p>
+นิยมใช้ขนมมงคล เช่น ทองหยิบ ทองหยอด ฝอยทอง
+เพื่อสื่อถึงความรักยืนยาว ความมั่งคั่ง และชีวิตคู่ที่หวานชื่น
+</p>
+</div>
+</div>
+
+<!-- งานขึ้นบ้านใหม่ -->
+<div class="card">
+<img src="งานขึ้นบ้านใหม่.jpg" onclick="openLightbox(this.src)">
+<div class="content">
+<h3>งานขึ้นบ้านใหม่</h3>
+<p>
+ขนมมงคลช่วยเสริมสิริมงคลแก่ผู้อยู่อาศัย
+เชื่อว่าจะนำความเจริญรุ่งเรืองและความอบอุ่นมาสู่บ้าน
+</p>
+</div>
+</div>
+
+<!-- งานบวช -->
+<div class="card">
+<img src="งานบวช.jpg" onclick="openLightbox(this.src)">
+<div class="content">
+<h3>งานบวช</h3>
+<p>
+ใช้ขนมมงคลเพื่อแสดงความเคารพและความเป็นสิริมงคล
+แก่ผู้บวชและครอบครัว
+</p>
+</div>
+</div>
+
+<!-- งานมงคลทางศาสนา -->
+<div class="card">
+<img src="มงคล.webp" onclick="openLightbox(this.src)">
+<div class="content">
+<h3>งานมงคลทางศาสนา</h3>
+<p>
+เช่น งานทำบุญบ้าน งานวันสำคัญทางศาสนา
+เพื่อเสริมบุญกุศลและความสงบสุข
+</p>
+</div>
+</div>
+
+<!-- งานรับรองแขก -->
+<div class="card">
+<img src="รับเเขกผู้ใหญ่.jpg" onclick="openLightbox(this.src)">
+<div class="content">
+<h3>งานรับรองแขกผู้ใหญ่</h3>
+<p>
+ใช้ขนมมงคลไทยเป็นของรับรอง
+แสดงถึงความประณีตและวัฒนธรรมไทยอันงดงาม
+</p>
+</div>
+</div>
+
+<!-- งานประเพณีไทย -->
+<div class="card">
+<img src="ประเพณีไทย.webp" onclick="openLightbox(this.src)">
+<div class="content">
+<h3>งานประเพณีไทย</h3>
+<p>
+เช่น งานสงกรานต์ งานลอยกระทง
+เพื่อสืบสานวัฒนธรรมและความเป็นไทย
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2025 เว็บไซต์ขนมมงคล 9 ชนิด</p>
+<p>
+<a href="index.html">หน้าแรก</a> |
+<a href="history.html">ประวัติ</a> |
+<a href="howto.html">ขั้นตอน</a> |
+<a href="occasion.html">งานที่นิยม</a> |
+<a href="place.html">แหล่งสถานที่นิยม</a>
+</p>
+</footer>
+
+<div class="lightbox" onclick="this.style.display='none'">
+<img id="lightbox-img">
+</div>
+
+<script>
+function openLightbox(src){
+    document.getElementById("lightbox-img").src = src;
+    document.querySelector(".lightbox").style.display="flex";
+}
+</script>
+
+</body>
+</html>

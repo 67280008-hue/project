@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>ขนมมงคล 9 ชนิด | ขั้นตอนการทำ</title>
+
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:url("https://i.imgur.com/5ZQZQZP.jpg");
+    background-size:cover;
+    background-attachment:fixed;
+    color:#3b2a1a;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    position:fixed;top:0;width:100%;
+    background:rgba(120,0,0,0.95);
+    padding:15px 40px;
+    display:flex;justify-content:space-between;
+    align-items:center;z-index:1000;
+}
+nav h3{color:gold;margin:0;}
+nav a{
+    color:white;text-decoration:none;
+    margin-left:20px;font-weight:bold;
+}
+nav a:hover{color:gold;}
+
+section{padding:120px 80px;}
+
+/* ===== กรอบหลัก ===== */
+.thai-box{
+    background:rgba(255,255,255,0.97);
+    padding:60px;border-radius:30px;
+    border:25px solid transparent;
+    border-image:url("https://i.imgur.com/2sF4FfO.png") 30 round;
+    box-shadow:0 25px 50px rgba(0,0,0,0.3);
+}
+
+h1{text-align:center;color:#b8860b;font-size:44px;}
+h2{color:#b8860b;}
+
+/* ===== ACCORDION ===== */
+.accordion{
+    background:linear-gradient(#fff,#fff7df);
+    border:3px solid #d4af37;
+    border-radius:20px;
+    margin:25px 0;
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+}
+.accordion-header{
+    padding:25px;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+    color:#8b6b1f;
+}
+.accordion-content{
+    display:none;
+    padding:25px;
+    border-top:2px solid #d4af37;
+    animation:fade 0.3s;
+}
+@keyframes fade{
+    from{opacity:0;transform:translateY(-5px)}
+    to{opacity:1;transform:none}
+}
+
+/* ===== รูป ===== */
+.step-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;margin-top:20px;
+}
+.step-grid img{
+    width:100%;height:220px;
+    object-fit:cover;border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.35);
+    cursor:pointer;transition:0.3s;
+}
+.step-grid img:hover{
+    transform:translateY(-8px) scale(1.05);
+}
+
+/* ===== LIGHTBOX ===== */
+.lightbox{
+    position:fixed;top:0;left:0;
+    width:100%;height:100%;
+    background:rgba(0,0,0,0.85);
+    display:none;justify-content:center;
+    align-items:center;z-index:2000;
+}
+.lightbox img{
+    max-width:80%;max-height:80%;
+    border-radius:20px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#3a1f0a;color:gold;
+    text-align:center;padding:40px;
+}
+footer a{color:gold;text-decoration:none;margin:0 10px;}
+
+@media(max-width:900px){
+    section{padding:120px 30px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h3>ขนมมงคล 9 ชนิด</h3>
+<div>
+<a href="index.html">หน้าแรก</a>
+<a href="history.html">ประวัติ</a>
+<a href="howto.html">ขั้นตอน</a>
+<a href="occasion.html">งานที่นิยม</a>
+<a href="place.html">แหล่งสถานที่นิยม</a>
+</div>
+</nav>
+
+<section>
+<div class="thai-box">
+
+<h1>วิธีการทำขนมมงคล 9 ชนิด</h1>
+
+<!-- ===== TEMPLATE (ใช้ซ้ำได้) ===== -->
+
+<!-- 1 -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">1. ขนมชั้น</div>
+<div class="accordion-content">
+    <h3>ส่วนผสม</h3>
+<ul>
+<li>แป้งมันสำปะหลัง</li>
+<li>แป้งข้าวเจ้า</li>
+<li>กะทิ</li>
+<li>น้ำตาลทราย</li>
+<li>สีผสมอาหาร</li>
+</ul>
+    <h3>ขั้นตอนการทำ</h3>
+<ul>
+<li>ผสมแป้งทั้งสองชนิดกับน้ำตาลและกะทิ คนจนแป้งละลายไม่เป็นเม็ด</li>
+<li>แบ่งแป้งออกเป็นส่วน ๆ แล้วผสมสีตามต้องการ</li>
+<li>ตั้งลังถึงให้น้ำเดือด เทแป้งชั้นแรกลงพิมพ์ นึ่งจนสุก</li>
+<li>เทแป้งสีถัดไป นึ่งซ้ำทีละชั้นจนได้จำนวนชั้นตามต้องการ</li>
+<li>เมื่อครบทุกชั้น พักให้เย็นก่อนตัดเป็นชิ้น</li>
+</ul>
+<div class="step-grid">
+<img src="วิธีขนมชั้น.png" onclick="openLightbox(this.src)">
+
+
+</div>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">2. ทองหยิบ</div>
+<div class="accordion-content">
+<h3>ส่วนผสม</h3>
+<ul>
+<li>ไข่แดง</li>
+<li>น้ำตาลทราย</li>
+<li>น้ำเชื่อม</li>
+</ul>
+<h3>ขั้นตอนการทำ</h3>
+<ul>        
+<li>ทำน้ำเชื่อมโดยต้มน้ำกับน้ำตาลให้เดือด</li>
+<li>ตีไข่แดงให้ขึ้นฟูเล็กน้อย</li>
+<li>ตักไข่แดงหยอดลงในน้ำเชื่อม</li>
+<li>เมื่อสุก ตักขึ้นแล้วจับจีบให้เป็นรูปดอกไม้</li>
+<li>พักให้สะเด็ดน้ำเชื่อม</li> 
+</ul>
+<div class="step-grid">
+<img src="ขั้นตอนทองหยิบ.png" onclick="openLightbox(this.src)">
+</div>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">3. ทองหยอด</div>
+<div class="accordion-content">
+<h3>ส่วนผสม</h3>
+<ul>
+<li>ไข่แดง</li>
+<li>แป้งข้าวเจ้า</li>
+<li>น้ำตาลทราย</li>
+<li>น้ำลอยดอกมะลิ</li>
+</ul>
+<h3>ขั้นตอนการทำ</h3>
+<ul>
+<li>ทำน้ำเชื่อมให้เดือดจัด</li>
+<li>ผสมไข่แดงกับแป้งให้เข้ากัน</li>
+<li>หยอดส่วนผสมลงในน้ำเชื่อม</li>
+<li>ต้มจนขนมลอยขึ้น แสดงว่าสุก</li>
+<li>ตักขึ้นพักให้สะเด็ดน้ำเชื่อม</li>
+</ul>
+<div class="step-grid">
+<img src="ขั้นตอนทองหยอด.png" onclick="openLightbox(this.src)">
+</div>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">4. ฝอยทอง</div>
+<div class="accordion-content">
+<h3>ส่วนผสม</h3>
+<ul>
+<li>ไข่แดง</li>
+<li>น้ำตาลทราย</li>
+<li>น้ำลอยดอกมะลิ</li>
+</ul>
+<h3>ขั้นตอนการทำ</h3>
+<ul>
+<li>ตีไข่แดง กรองให้เนียน</li>
+<li>ผสมน้ำตาลกับน้ำลอยดอกมะลิ ต้มน้ำเชื่อมให้เดือด</li>
+<li>ใช้กระบวยเจาะรูเล็ก ๆ หยอดไข่ลงในน้ำเชื่อม</li>
+<li>ต้มจนขนมสุกและลอยขึ้น แล้วใช้ไม้พาดจัดเป็นแพ</li> 
+<li>พักให้สะเด็ดน้ำเชื่อม</li> 
+</ul>
+<div class="step-grid">
+<img src="ขั้นตอนฝอยทอง.png" onclick="openLightbox(this.src)">
+</div>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">5. เม็ดขนุน</div>
+<div class="accordion-content">
+<h3>ส่วนผสม</h3>
+<ul>
+<li>ถั่วเขียวเลาะเปลือก</li>
+<li>กะทิ</li>
+<li>น้ำตาลทราย</li>
+<li>ไข่แดง</li>
+</ul>
+<h3>ขั้นตอนการทำ</h3>
+<ul>
+<li>นึ่งถั่วเขียวจนสุก นำมาบดละเอียด</li>
+<li>ผสมถั่วบดกับกะทิและน้ำตาล กวนจนแห้ง</li>
+<li>ปั้นเป็นเม็ดขนุนขนาดพอดีคำ</li>              
+<li>ชุบไข่แดงแล้วทอดจนเหลืองทอง</li>
+<li>ตักขึ้นพักให้สะเด็ดน้ำเชื่อม</li>
+</ul>
+<div class="step-grid">
+<img src="ขั้นตอนเม็ดขนุน.png" onclick="openLightbox(this.src)">
+</div>
+</div>
+</div>
+
+<!-- 6 -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">6. ขนมถ้วยฟู</div>
+<div class="accordion-content">
+<h3>ส่วนผสม</h3>
+<ul>
+<li>แป้งข้าวเจ้า</li>
+<li>น้ำตาลทราย</li>
+<li>ยีสต์</li>
+<li>น้ำ</li>
+</ul>
+<h3>ขั้นตอนการทำ</h3>
+<ul>
+<li>ผสมแป้ง น้ำตาล ยีสต์ และน้ำเข้าด้วยกัน</li>
+<li>เติมน้ำ คนให้เนียน แล้วพักแป้งให้ขึ้นฟูประมาณ 1 ชั่วโมง</li>
+<li>ตักแป้งใส่พิมพ์ที่ทาน้ำมันไว้</li>
+<li>นึ่งให้ไฟแรงจนขนมสุกและฟูเต็มพิมพ์</li>
+<li>พักให้เย็นก่อนนำออกจากพิมพ์</li>
+</ul>
+<div class="step-grid">
+<img src="ขั้นตอนขนมถ้วยฟู.png" onclick="openLightbox(this.src)">
+</div>
+</div>
+</div>
+
+<!-- 7 -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">7. จ่ามงกุฎ</div>
+<div class="accordion-content">
+<h3>ส่วนผสม</h3>
+<ul>
+<li>ถั่วเขียวกวน</li>
+<li>กะทิ</li>
+<li>น้ำตาล</li>
+<li>เมล็ดแตงโมเชื่อม</li>
+</ul>
+<h3>ขั้นตอนการทำ</h3>
+<ul>
+<li>กวนถั่วเขียวกับกะทิและน้ำตาลจนเหนียว</li>
+<li>ปั้นเป็นก้อนกลมแบน</li>
+<li>ตกแต่งด้านบนด้วยเมล็ดแตงโมเชื่อมให้เป็นรูปมงกุฎ</li>
+<li>พักให้ขนมเซ็ตตัวก่อนจัดเสิร์ฟ</li>
+</ul>
+<div class="step-grid">
+<img src="ขั้นตอนจ่ามงกุฎ.png" onclick="openLightbox(this.src)">
+</div>
+</div>
+</div>
+
+<!-- 8 -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">8. ทองเอก</div>
+<div class="accordion-content">
+<h3>ส่วนผสม</h3>
+<ul>
+<li>แป้งข้าวเจ้า</li>
+<li>กะทิ</li>
+<li>น้ำตาลทราย</li>
+<li>แต้มทองคำเปลว</li>
+</ul>
+<h3>ขั้นตอนการทำ</h3>
+<ul>
+<li>กวนแป้ง กะทิ และน้ำตาลด้วยไฟอ่อน</li>
+<li>คนจนแป้งเหนียวและไม่ติดหม้อ</li>
+<li>ตักแป้งใส่พิมพ์ที่ทาน้ำมันไว้ กดให้แน่น</li>
+<li>พักให้เย็นแล้วคว่ำออกจากพิมพ์</li>
+<li>แต้มด้วยทองคำเปลวด้านบน</li>
+</ul>
+<div class="step-grid">
+<img src="ขั้นตอนทองเอก.png" onclick="openLightbox(this.src)">
+</div>
+</div>
+</div>
+
+<!-- 9 -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">9. เสน่ห์จันทร์</div>
+<div class="accordion-content">
+<h3>ส่วนผสม</h3>
+<ul>
+<li>แป้งสาลี</li>
+<li>กะทิ</li>
+<li>น้ำตาลทราย</li>
+<li>กลิ่นหรือผงจันทน์เทศ</li>
+</ul>
+<h3>ขั้นตอนการทำ</h3>
+<ul>
+<li>ผสมแป้ง กะทิ น้ำตาล และกลิ่นจันทน์เทศให้เข้ากัน</li>
+<li>ตักแป้งใส่พิมพ์ที่ทาน้ำมันไว้ กดให้แน่น</li>
+<li>ปั้นเป็นลูกกลม</li> 
+<li>กดลายดอกไม้</li>
+<li>อบในเตาอบจนสุกและเหลืองทอง</li>
+</ul>
+<div class="step-grid">
+<img src="จันทร์.png" onclick="openLightbox(this.src)">
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2025 ขนมมงคล 9 ชนิด</p>
+</footer>
+
+<div class="lightbox" onclick="this.style.display='none'">
+<img id="lightbox-img">
+</div>
+
+<script>
+function toggle(el){
+    let content = el.nextElementSibling;
+    content.style.display = content.style.display === "block" ? "none" : "block";
+}
+function openLightbox(src){
+    document.getElementById("lightbox-img").src = src;
+    document.querySelector(".lightbox").style.display="flex";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ขนมมงคล 9 ชนิด | ประวัติความเป็นมา</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        /* ===== พื้นหลังลายไทย (เปลี่ยนรูปได้) ===== */
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: url("./assets/images/bg.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+            color: #3b2a1a;
+        }
+
+        /* ===== NAVBAR ===== */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(120, 0, 0, 0.95);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        nav h3 {
+            color: gold;
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        /* ===== SECTION ===== */
+        section {
+            padding: 120px 80px;
+        }
+
+        /* ===== กรอบลายไทย / กรอบทอง ===== */
+        .thai-box {
+            background: rgba(255, 255, 255, 0.97);
+            padding: 60px;
+            border-radius: 30px;
+
+            /* กรอบลายไทย */
+            border: 25px solid transparent;
+            border-image: url("./assets/images/frame.png") 30 round;
+
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            margin-bottom: 80px;
+        }
+
+        /* ===== หัวข้อ ===== */
+        h1 {
+            text-align: center;
+            font-size: 44px;
+            color: #b8860b;
+        }
+
+        h2 {
+            color: #b8860b;
+        }
+
+        /* ===== รูปลอย ===== */
+        .float-img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+            margin: 40px 0;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .float-img:hover {
+            transform: translateY(-10px) scale(1.04);
+        }
+
+        /* ===== GRID รูปภาพ ===== */
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .image-grid img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .image-grid img:hover {
+            transform: translateY(-10px) scale(1.05);
+        }
+
+        /* ===== LIGHTBOX ===== */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+        }
+
+        .lightbox img {
+            max-width: 80%;
+            max-height: 80%;
+            border-radius: 20px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #3a1f0a;
+            color: gold;
+            text-align: center;
+            padding: 40px;
+        }
+
+        footer a {
+            color: gold;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media(max-width:900px) {
+            section {
+                padding: 120px 30px
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR เชื่อมครบ 5 เพจ ===== -->
+    <nav>
+        <h3>ขนมมงคล 9 ชนิด</h3>
+        <div>
+            <a href="index.html">หน้าแรก</a>
+            <a href="history.html">ประวัติ</a>
+            <a href="howto.html">ขั้นตอน</a>
+            <a href="occasion.html">โอกาส</a>
+            <a href="place.html">แหล่งดัง</a>
+        </div>
+    </nav>
+
+    <!-- ===== CONTENT ===== -->
+    <section>
+        <div class="thai-box">
+
+            <h1>ประวัติความเป็นมาของขนมมงคล 9 ชนิด</h1>
+
+            <p style="font-size:18px; line-height:1.9;">
+                ขนมมงคลไทยเป็นส่วนหนึ่งของวัฒนธรรมและประเพณีไทย
+                ที่มีการสืบทอดมาอย่างยาวนานตั้งแต่อดีต
+                โดยเฉพาะในราชสำนักไทย
+                ซึ่งขนมแต่ละชนิดไม่ได้มีเพียงรสชาติอร่อย
+                แต่ยังแฝงไปด้วยความหมายอันเป็นสิริมงคล
+            </p>
+
+            <img src="ประวัติ.jpg" class="float-img" onclick="openLightbox(this.src)">
+
+            <h2>จุดเริ่มต้นของขนมมงคลไทย</h2>
+            <p>
+                ขนมไทยมีจุดเริ่มต้นควบคู่กับวิถีชีวิตของคนไทยตั้งแต่สมัยโบราณ
+                โดยเกิดจากความอุดมสมบูรณ์ของทรัพยากรธรรมชาติ เช่น ข้าว มะพร้าว น้ำตาล และพืชพื้นบ้าน
+                คนไทยนำวัตถุดิบเหล่านี้มาประยุกต์เป็นอาหารหวาน ใช้รับประทานในชีวิตประจำวันและในพิธีกรรมต่าง ๆ
+
+                ในระยะแรก ขนมไทยมีลักษณะเรียบง่าย ทำจากข้าวและน้ำตาลเป็นหลัก เช่น ข้าวต้ม ข้าวเหนียวแก้ว และขนมกวน
+                ต่อมาพัฒนาให้มีความหลากหลายและประณีตมากขึ้นตามสภาพสังคมและวัฒนธรรม
+
+                ในสมัยกรุงสุโขทัยและกรุงศรีอยุธยา ขนมไทยเริ่มมีบทบาทสำคัญในราชสำนัก โดยเฉพาะในสมัยอยุธยา
+                ได้รับอิทธิพลจากชาวต่างชาติ เช่น จีน อินเดีย และโปรตุเกส ทำให้เกิดขนมที่ใช้ไข่แดงและมีสีสันสวยงาม เช่น
+                ทองหยิบ ทองหยอด และฝอยทอง ซึ่งได้รับการพัฒนาโดยท้าวทองกีบม้า
+
+                ขนมไทยไม่ได้เป็นเพียงอาหาร แต่สะท้อนภูมิปัญญา ความประณีต และความเชื่อของคนไทย
+                โดยเฉพาะความเชื่อเรื่องความเป็นสิริมงคล การตั้งชื่อ และการเลือกใช้ขนมในงานพิธีต่าง ๆ
+                จึงทำให้ขนมไทยกลายเป็นมรดกทางวัฒนธรรมที่สืบทอดมาจนถึงปัจจุบัน
+            </p>
+
+            <h2>ความเป็นมาและความสำคัญของขนมมงคลไทย ๙ ชนิด</h2>
+            <p>ขนมมงคลของไทยมีรากฐานมาจากวิถีชีวิต ความเชื่อ และพิธีกรรมที่สืบทอดกันมาแต่โบราณ โดยเฉพาะในงานมงคล เช่น
+                งานแต่งงาน ขึ้นบ้านใหม่ บวช หรือพิธีไหว้ครู ขนมเหล่านี้ไม่ได้เป็นเพียงอาหารหวานเท่านั้น
+                แต่ยังทำหน้าที่เป็น “สื่อทางวัฒนธรรม” ที่สะท้อนค่านิยม ความประณีต และความเชื่อเรื่องสิริมงคลของคนไทย
+
+                ในสมัยกรุงศรีอยุธยา ขนมไทยหลายชนิดได้รับการพัฒนาในราชสำนัก โดยเฉพาะกลุ่มขนมที่ใช้ไข่แดง เช่น ทองหยิบ
+                ทองหยอด ฝอยทอง ซึ่งได้รับอิทธิพลจากโปรตุเกสผ่าน ท้าวทองกีบม้า และถูกปรับรสชาติ รูปทรง
+                และความหมายให้สอดคล้องกับวัฒนธรรมไทย
+                ทำให้ขนมเหล่านี้กลายเป็นสัญลักษณ์แห่งความมั่งคั่งและความเจริญรุ่งเรือง
+
+                ขนมอย่าง ขนมชั้น ขนมถ้วยฟู และเม็ดขนุน สะท้อนแนวคิดเรื่องความก้าวหน้า การงอกงาม และการได้รับการสนับสนุน
+                ซึ่งสอดคล้องกับสังคมเกษตรกรรมที่ให้คุณค่ากับการเติบโตและความอุดมสมบูรณ์ ส่วนขนมชาววังอย่าง จ่ามงกุฎ
+                ทองเอก และเสน่ห์จันทร์ แสดงถึงความประณีต ละเอียดอ่อน และศิลปะการปรุงแต่งอาหารขั้นสูงของไทย
+
+                นอกจากนี้ การตั้งชื่อขนมยังมีบทบาทสำคัญ เพราะคนไทยเชื่อว่าชื่อที่เป็นมงคลจะช่วยเสริมดวงชะตา เช่น “ทอง”
+                สื่อถึงความร่ำรวย “เอก” สื่อถึงความเป็นหนึ่ง และ “มงกุฎ” หมายถึงเกียรติยศสูงสุด จึงนิยมเลือกขนมมงคล ๙
+                ชนิดมาจัดรวมกัน เนื่องจากเลข ๙ เป็นเลขมงคล หมายถึงความก้าวหน้าและความเจริญไม่สิ้นสุด
+
+                ในปัจจุบัน แม้วิถีชีวิตจะเปลี่ยนไป แต่ขนมมงคล ๙ ชนิดยังคงมีคุณค่าในฐานะมรดกทางวัฒนธรรม
+                สะท้อนอัตลักษณ์ไทย ความอ่อนช้อย และภูมิปัญญาที่ควรอนุรักษ์และสืบทอดให้คนรุ่นหลัง</p>
+
+
+            <h2>ความหมายเชิงมงคลของขนมมงคล ๙ ชนิด</h2>
+            <p>
+                ขนมมงคลของไทยแต่ละชนิดมีชื่อ ลักษณะ และสีสันที่แฝงความหมายอันเป็นสิริมงคล
+                นิยมนำมาใช้ในพิธีและงานมงคลต่าง ๆ เพื่ออวยพรให้ผู้รับพบแต่ความสุข ความเจริญ และความสำเร็จในชีวิต
+            </p>
+
+            <h3>ความหมายเชิงมงคลของขนมมงคล ๙ ชนิด</h3>
+            <ul>
+                <li><strong>ขนมชั้น</strong> - สื่อถึงความเจริญก้าวหน้าเป็นลำดับขั้น</li>
+                <li><strong>ทองหยิบ</strong> - สื่อถึงความมั่งคั่งและหยิบจับเงินทอง</li>
+                <li><strong>ทองหยอด</strong> - หมายถึงการได้รับทรัพย์สินเงินทองอย่างต่อเนื่อง</li>
+                <li><strong>ฝอยทอง</strong> - สื่อถึงความรักยืนยาวและความผูกพันที่แน่นแฟ้น</li>
+                <li><strong>ขนมถ้วยฟู</strong> - หมายถึงความเจริญรุ่งเรืองและการได้รับการสนับสนุน</li>
+                <li><strong>เม็ดขนุน</strong> - สื่อถึงความอุดมสมบูรณ์และโชคลาภที่เพิ่มพูน</li>
+                <li><strong>จ่ามงกุฎ</strong> - หมายถึงเกียรติยศและความสำเร็จสูงสุดในชีวิต</li>
+                <li><strong>ทองเอก</strong> - สื่อถึงความเป็นหนึ่งและความโดดเด่นในทุกด้าน</li>
+                <li><strong>เสน่ห์จันทร์</strong> - หมายถึงเสน่ห์ดึงดูดใจและความรักที่หวานชื่น</li>
+</ul>
+            <!-- ===== รูปเพิ่มเติม ใส่ได้ไม่จำกัด ===== -->
+            <div class="image-grid">
+                <img src="ขนมชั้น.avif" onclick="openLightbox(this.src)">
+                <img src="ทองหยิบ.jpg" onclick="openLightbox(this.src)">
+                <img src="ทองหยอด.jpg" onclick="openLightbox(this.src)">
+                <img src="ฝอยทอง.jpg" onclick="openLightbox(this.src)">
+                <img src="ขนมถ้วยฟู.jpg" onclick="openLightbox(this.src)">
+                <img src="เม็ดขนุน.jpeg" onclick="openLightbox(this.src)">
+                <img src="จ่ามงกุฎ.jpg" onclick="openLightbox(this.src)">
+                <img src="ทองเอก.jpg" onclick="openLightbox(this.src)">
+                <img src="เสน่ห์จันทร์.jpg" onclick="openLightbox(this.src)">
+            </div>
+
+        </div>
+        
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2025 เว็บไซต์ขนมมงคล 9 ชนิด</p>
+        <p>
+            <a href="index.html">หน้าแรก</a> |
+            <a href="history.html">ประวัติ</a> |
+            <a href="howto.html">ขั้นตอน</a> |
+            <a href="occasion.html">งานที่นิยม</a> |
+            <a href="place.html">แหล่งสถานที่นิยม</a>
+        </p>
+    </footer>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox" onclick="this.style.display='none'">
+        <img id="lightbox-img">
+    </div>
+
+    <script>
+        function openLightbox(src) {
+            document.getElementById("lightbox-img").src = src;
+            document.querySelector(".lightbox").style.display = "flex";
+        }
+    </script>
+
+</body>
+
+</html>
